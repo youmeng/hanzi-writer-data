@@ -26,13 +26,13 @@ missing_marker = '？'
 graphics_data = {}
 dict_data = {}
 
-with open(dictionary_file) as f:
+with open(dictionary_file,'r',encoding='UTF-8') as f:
   lines = f.readlines()
   for line in lines:
     decoded_line = json.loads(line)
     dict_data[decoded_line['character']] = decoded_line
 
-with open(graphics_file) as f:
+with open(graphics_file,'r',encoding='UTF-8') as f:
   lines = f.readlines()
   for line in lines:
     decoded_line = json.loads(line)
@@ -87,8 +87,8 @@ for char in graphics_data:
 
 for char, data in graphics_data.items():
   out_file = os.path.join(output_dir, f'{char}.json')
-  with open(out_file, 'w') as f:
+  with open(out_file, 'w', encoding='UTF-8') as f:
     f.write(json.dumps(data, ensure_ascii=False))
 
-with open(os.path.join(output_dir, 'all.json'), 'w') as f:
+with open(os.path.join(output_dir, 'all.json'), 'w', encoding='UTF-8') as f:
   f.write(json.dumps(graphics_data, ensure_ascii=False))
