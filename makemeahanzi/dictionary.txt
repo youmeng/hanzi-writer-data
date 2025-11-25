@@ -1,0 +1,207 @@
+{"character":"⺀","pinyin":[],"decomposition":"？","radical":"⺀","matches":[null,null]}
+{"character":"⺊","pinyin":[],"decomposition":"？","radical":"⺊","matches":[null,null]}
+{"character":"⺌","pinyin":[],"decomposition":"？","radical":"⺌","matches":[null,null,null]}
+{"character":"⺍","pinyin":[],"decomposition":"？","radical":"⺍","matches":[null,null,null]}
+{"character":"⺮","pinyin":[],"decomposition":"⿰⿸⿰丿一丶⿸⿰丿一丶","radical":"竹","matches":[[0,0,0],[0,0,1],[0,1],[1,0,0],[1,0,1],[1,1]]}
+{"character":"㔾","definition":"(same as U+7B44 筄) last name; KangXi radical 26; a joint, a seal, (ancient form of 節)\r","pinyin":["xiān"],"decomposition":"⿺？？","radical":"㔾","matches":[null,null]}
+{"character":"䒑","definition":"(non-classical form of 艸) grass; straw; herbs; weeds\r","pinyin":["cǎo"],"decomposition":"⿱丷一","radical":"艸","matches":[[0],[0],[1]]}
+{"character":"一","definition":"one; a, an; alone\r","pinyin":["yī"],"decomposition":"？","radical":"一","matches":[null]}
+{"character":"丁","definition":"male adult; robust, vigorous; 4th heavenly stem\r","pinyin":["dīng"],"decomposition":"⿱一亅","radical":"一","matches":[[0],[1]]}
+{"character":"七","definition":"seven\r","pinyin":["qī"],"decomposition":"⿻乚一","radical":"一","matches":[[1],[0]]}
+{"character":"丄","definition":"above\r","pinyin":["shàng"],"decomposition":"⿱丨一","radical":"一","matches":[[0],[1]]}
+{"character":"丆","definition":"kwukyel\r","pinyin":["hǎn"],"decomposition":"⿱一丿","radical":"一","matches":[[0],[1]]}
+{"character":"三","definition":"three\r","pinyin":["sān"],"decomposition":"⿱一二","radical":"一","matches":[[0],[1],[1]]}
+{"character":"上","definition":"top; superior, highest; go up, send up\r","pinyin":["shàng"],"decomposition":"⿱⺊一","radical":"一","matches":[[0],[0],[1]]}
+{"character":"东","definition":"east, eastern, eastward\r","pinyin":["dōng"],"decomposition":"⿻⿻一？小","radical":"一","matches":[[0,0],null,[1],[1],[1]]}
+{"character":"丨","definition":"(same as U+3021 HANGZHOU NUMERAL ONE 〡) number one; line; KangXi radical 2\r","pinyin":["gǔn"],"decomposition":"？","radical":"丨","matches":[null]}
+{"character":"丬","definition":"half of tree trunk; rad. no. 90\r","pinyin":["qiáng"],"decomposition":"⿰冫丨","radical":"丬","matches":[[0],[0],[1]]}
+{"character":"丰","definition":"abundant, lush, bountiful, plenty\r","pinyin":["fēng"],"decomposition":"⿻三丨","radical":"丨","matches":[[0],[0],[0],[1]]}
+{"character":"丶","definition":"dot; KangXi radical 3\r","pinyin":["zhǔ"],"decomposition":"？","radical":"丶","matches":[null]}
+{"character":"丷","definition":"kwukyel\r","pinyin":["ha"],"decomposition":"⿰丶？","radical":"丷","matches":[[0],null]}
+{"character":"为","definition":"do, handle, govern, act; be\r","pinyin":["wèi"],"decomposition":"⿵力⿻丶丶","radical":"丶","matches":[[1,0],[0],[0],[1,1]]}
+{"character":"举","definition":"raise, lift up; recommend\r","pinyin":["jǔ"],"decomposition":"⿱兴⿻二丨","radical":"丶","matches":[[0],[0],[0],[0],[0],[0],[1,0],[1,0],[1,1]]}
+{"character":"丿","definition":"line; KangXi radical 4\r","pinyin":["piě"],"decomposition":"？","radical":"丿","matches":[null]}
+{"character":"乀","definition":"stretch\r","pinyin":["fú"],"decomposition":"？","radical":"丿","matches":[null]}
+{"character":"乁","pinyin":["yí"],"decomposition":"？","radical":"丿","matches":[null]}
+{"character":"乂","definition":"govern, control, manage; nurture\r","pinyin":["yì"],"decomposition":"⿻丿？","radical":"丿","matches":[[0],null]}
+{"character":"乚","definition":"hidden, mysterious, secret; to conceal; small; minute\r","pinyin":["yǐn"],"decomposition":"？","radical":"乚","matches":[null]}
+{"character":"乛","definition":"kwukyel\r","pinyin":["ya"],"decomposition":"？","radical":"乛","matches":[null]}
+{"character":"习","definition":"practice; flapping wings\r","pinyin":["xí"],"decomposition":"⿹？冫","radical":"乙","matches":[null,[1],[1]]}
+{"character":"买","definition":"buy, purchase; bribe, persuade\r","pinyin":["mǎi"],"decomposition":"⿱乛头","radical":"大","matches":[[0],[1],[1],[1],[1],[1]]}
+{"character":"亅","definition":"hook; KangXi radical 6\r","pinyin":["jué"],"decomposition":"？","radical":"亅","matches":[null]}
+{"character":"了","definition":"to finish; particle of completed action\r","pinyin":["le"],"decomposition":"⿱乛亅","radical":"亅","matches":[[0],[1]]}
+{"character":"二","definition":"two; twice\r","pinyin":["èr"],"decomposition":"⿱一一","radical":"二","matches":[[0],[1]]}
+{"character":"五","definition":"five; surname\r","pinyin":["wǔ"],"decomposition":"⿱一？","radical":"二","matches":[[0],null,null,null]}
+{"character":"井","definition":"well, mine shaft, pit\r","pinyin":["jǐng"],"decomposition":"⿻一廾","radical":"二","matches":[[0],[1],[1],[1]]}
+{"character":"些","definition":"little, few; rather, somewhat\r","pinyin":["xiē"],"decomposition":"⿱此二","radical":"二","matches":[[0],[0],[0],[0],[0],[0],[1],[1]]}
+{"character":"亠","definition":"head; KangXi radical 8\r","pinyin":["tóu"],"decomposition":"⿱丶一","radical":"亠","matches":[[0],[1]]}
+{"character":"亡","definition":"death, destroyed; lose, perish\r","pinyin":["wáng"],"decomposition":"⿱丶匸","radical":"亠","matches":[[0],[1],[1]]}
+{"character":"交","definition":"mix; intersect; exchange, communicate; deliver\r","pinyin":["jiāo"],"decomposition":"⿱亠父","radical":"亠","matches":[[0],[0],[1],[1],[1],[1]]}
+{"character":"京","definition":"capital city\r","pinyin":["jīng"],"decomposition":"⿳亠口小","radical":"亠","matches":[[0],[0],[1],[1],[1],[2],[2],[2]]}
+{"character":"人","definition":"man; people; mankind; someone else\r","pinyin":["rén"],"decomposition":"⿸丿？","radical":"人","matches":[[0],null]}
+{"character":"亻","definition":"radical number 9\r","pinyin":["rén"],"decomposition":"⿱丿丨","radical":"亻","matches":[[0],[1]]}
+{"character":"件","definition":"numerary adjunct for article; matter\r","pinyin":["jiàn"],"decomposition":"⿰亻牛","radical":"亻","matches":[[0],[0],[1],[1],[1],[1]]}
+{"character":"信","definition":"trust, believe; letter\r","pinyin":["xìn"],"decomposition":"⿰亻言","radical":"亻","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"做","definition":"work, make; act\r","pinyin":["zuò"],"decomposition":"⿰亻故","radical":"亻","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"八","definition":"eight; all around, all sides\r","pinyin":["bā"],"decomposition":"⿰丿乁","radical":"八","matches":[[0],[1]]}
+{"character":"兴","definition":"thrive, prosper, flourish\r","pinyin":["xìng"],"decomposition":"⿳⺍一八","radical":"八","matches":[[0],[0],[0],[1],[2],[2]]}
+{"character":"具","definition":"tool, implement; draw up, write\r","pinyin":["jù"],"decomposition":"⿱目⿱一八","radical":"八","matches":[[0],[0],[0],[0],[0],[1,0],[1,1],[1,1]]}
+{"character":"冂","definition":"wide; KangXi radical 13\r","pinyin":["jiōng"],"decomposition":"⿻丨？","radical":"冂","matches":[null,[0]]}
+{"character":"冊","definition":"book, volume, register, list\r","pinyin":["cè"],"decomposition":"⿻冂卄","radical":"冂","matches":[[0],[0],[1],[1],[1]]}
+{"character":"册","definition":"book, volume, register, list\r","pinyin":["cè"],"decomposition":"⿻⿰冂冂一","radical":"冂","matches":[[0,0],[0,0],[0,1],[0,1],[1]]}
+{"character":"冖","definition":"cover; KangXi radical 14\r","pinyin":["mì"],"decomposition":"⿰丶乛","etymology":{"type":"ideographic","hint":"?s"},"radical":"冖","matches":[[0],[1]]}
+{"character":"军","definition":"army, military; soldiers, troops\r","pinyin":["jūn"],"decomposition":"⿱冖车","radical":"车","matches":[[0],[0],[1],[1],[1],[1]]}
+{"character":"冫","definition":"ice; KangXi radical 15\r","pinyin":["bīng"],"decomposition":"⿱丶？","radical":"冫","matches":[[0],[0]]}
+{"character":"力","definition":"power, capability, influence\r","pinyin":["lì"],"decomposition":"⿻？丿","radical":"力","matches":[null,[1]]}
+{"character":"功","definition":"achievement, merit, good result\r","pinyin":["gōng"],"decomposition":"⿰工力","etymology":{"type":"pictophonetic","phonetic":"工","semantic":"力"},"radical":"力","matches":[[0],[0],[0],[1],[1]]}
+{"character":"努","definition":"to exert, strive, make an effort; to pout\r","pinyin":["nǔ"],"decomposition":"⿱奴力","etymology":{"type":"pictophonetic","phonetic":"奴","semantic":"力"},"radical":"力","matches":[[0],[0],[0],[0],[0],[1],[1]]}
+{"character":"勹","definition":"wrap; KangXi radical 20\r","pinyin":["bāo"],"decomposition":"⿻丿？","radical":"勹","matches":[[0],null]}
+{"character":"匕","definition":"spoon, ladle; knife, dirk\r","pinyin":["bǐ"],"decomposition":"⿻乚丿","radical":"匕","matches":[[1],[0]]}
+{"character":"匸","definition":"box; KangXi radical 23\r","pinyin":["xì"],"decomposition":"？","radical":"匸","matches":[null,null]}
+{"character":"十","definition":"ten, tenth; complete; perfect\r","pinyin":["shí"],"decomposition":"⿻一丨","radical":"十","matches":[[0],[1]]}
+{"character":"千","definition":"thousand; many, numerous; very; (Cant.) a cheater, swindler\r","pinyin":["qiān"],"decomposition":"⿱丿十","radical":"十","matches":[[0],[1],[1]]}
+{"character":"卄","definition":"twenty, twentieth\r","pinyin":["niàn"],"decomposition":"⿻丨十","radical":"一","matches":[[0],[1],[1]]}
+{"character":"半","definition":"half\r","pinyin":["bàn"],"decomposition":"⿻丷？","radical":"十","matches":[[0],[0],null,null,null]}
+{"character":"卖","definition":"sell; betray; show off\r","pinyin":["mài"],"decomposition":"⿱十买","etymology":{"type":"pictophonetic","phonetic":"买","semantic":"十"},"radical":"十","matches":[[0],[0],[1],[1],[1],[1],[1],[1]]}
+{"character":"卩","definition":"seal; KangXi radical 26\r","pinyin":["jié"],"decomposition":"⿻丨？","radical":"卩","matches":[[0],null]}
+{"character":"卫","definition":"guard, protect, defend\r","pinyin":["wèi"],"decomposition":"⿱？丄","radical":"卩","matches":[null,[1],[1]]}
+{"character":"卷","definition":"scroll; curl; make a comeback\r","pinyin":["juǎn"],"decomposition":"⿱龹㔾","radical":"㔾","matches":[[0],[0],[0],[0],[0],[0],[1],[1]]}
+{"character":"厂","definition":"factory, workshop; radical 27\r","pinyin":["chǎng"],"decomposition":"⿰丿一","radical":"厂","matches":[[1],[0]]}
+{"character":"原","definition":"source, origin, beginning\r","pinyin":["yuán"],"decomposition":"⿸厂⿱白小","radical":"厂","matches":[[0],[0],[1,0],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1]]}
+{"character":"又","definition":"and, also, again, in addition\r","pinyin":["yòu"],"decomposition":"⿻？？","radical":"又","matches":[null,null]}
+{"character":"双","definition":"set of two, pair, couple; both\r","pinyin":["shuāng"],"decomposition":"⿰又又","radical":"又","matches":[[0],[0],[1],[1]]}
+{"character":"叟","definition":"old man; elder\r","pinyin":["sǒu"],"decomposition":"⿱⿻臼丨又","radical":"又","matches":[[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,1],[1],[1]]}
+{"character":"口","definition":"mouth; open end; entrance, gate\r","pinyin":["kǒu"],"decomposition":"？","radical":"口","matches":[null,null,null]}
+{"character":"古","definition":"old, classic, ancient\r","pinyin":["gǔ"],"decomposition":"⿱十口","radical":"口","matches":[[0],[0],[1],[1],[1]]}
+{"character":"可","definition":"may, can, -able; possibly\r","pinyin":["kě"],"decomposition":"⿹丁口","radical":"口","matches":[[0],[1],[1],[1],[0]]}
+{"character":"司","definition":"take charge of, control, manage; officer\r","pinyin":["sī"],"decomposition":"⿹？⿱一口","radical":"口","matches":[[1,0],[1,0],[1,1],[1,1],[1,1]]}
+{"character":"名","definition":"name, rank, title, position\r","pinyin":["míng"],"decomposition":"⿸夕口","radical":"口","matches":[[0],[0],[0],[1],[1],[1]]}
+{"character":"吴","definition":"name of warring state; surname\r","pinyin":["wú"],"decomposition":"⿱口天","radical":"口","matches":[[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"吾","definition":"i, my, our; resist, impede\r","pinyin":["wú"],"decomposition":"⿱五口","etymology":{"type":"pictophonetic","phonetic":"五","semantic":"口"},"radical":"口","matches":[[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"囗","definition":"erect, proud; upright; bald\r","pinyin":["wéi"],"decomposition":"⿱冂一","radical":"囗","matches":[[0],[0],[1]]}
+{"character":"因","definition":"cause, reason; by; because (of)\r","pinyin":["yīn"],"decomposition":"⿴囗大","radical":"囗","matches":[[0],[0],[1],[1],[1],[0]]}
+{"character":"土","definition":"soil, earth; items made of earth\r","pinyin":["tǔ"],"decomposition":"⿱十一","radical":"土","matches":[[0],[0],[1]]}
+{"character":"圣","definition":"holy, sacred\r","pinyin":["shèng"],"decomposition":"⿱又土","radical":"土","matches":[[0],[0],[1],[1],[1]]}
+{"character":"夂","definition":"go; KangXi radical 34\r","pinyin":["zhǐ"],"decomposition":"⿻丿又","radical":"夂","matches":[[0],[1],[1]]}
+{"character":"复","definition":"return; repeat; repeatedly\r","pinyin":["fù"],"decomposition":"⿱⿰丿一⿱日夂","radical":"夊","matches":[[0,0],[0,1],[1,0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1]]}
+{"character":"夕","definition":"evening, night, dusk; slanted\r","pinyin":["xī"],"decomposition":"⿴？丶","radical":"夕","matches":[null,null,[1]]}
+{"character":"大","definition":"big, great, vast, large, high\r","pinyin":["dà"],"decomposition":"⿻一人","radical":"大","matches":[[0],[1],[1]]}
+{"character":"天","definition":"sky, heaven; god, celestial\r","pinyin":["tiān"],"decomposition":"⿱一大","radical":"大","matches":[[0],[1],[1],[1]]}
+{"character":"夫","definition":"man, male adult, husband; those\r","pinyin":["fū"],"decomposition":"⿻一大","radical":"大","matches":[[0],[1],[1],[1]]}
+{"character":"头","definition":"head; top; chief, first; boss\r","pinyin":["tóu"],"decomposition":"⿻⺀大","radical":"大","matches":[[0],[0],[1],[1],[1]]}
+{"character":"奇","definition":"strange, unusual, uncanny, occult\r","pinyin":["qí"],"decomposition":"⿱大可","radical":"大","matches":[[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"女","definition":"woman, girl; feminine; rad. 38\r","pinyin":["nǚ"],"decomposition":"⿻？丆","radical":"女","matches":[null,[1],[1]]}
+{"character":"奴","definition":"slave, servant\r","pinyin":["nú"],"decomposition":"⿰女又","radical":"女","matches":[[0],[0],[0],[1],[1]]}
+{"character":"姑","definition":"father's sister; husband's mother\r","pinyin":["gū"],"decomposition":"⿰女古","etymology":{"type":"pictophonetic","phonetic":"古","semantic":"女"},"radical":"女","matches":[[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"姓","definition":"one's family name; clan, people\r","pinyin":["xìng"],"decomposition":"⿰女生","radical":"女","matches":[[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"委","definition":"appoint, send, commission\r","pinyin":["wěi"],"decomposition":"⿱禾女","radical":"女","matches":[[0],[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"子","definition":"offspring, child; fruit, seed of; 1st terrestrial branch\r","pinyin":["zi"],"decomposition":"⿻了一","radical":"子","matches":[[0],[0],[1]]}
+{"character":"宀","definition":"roof; KangXi radical 40\r","pinyin":["mián"],"decomposition":"⿱丶冖","radical":"宀","matches":[[0],[1],[1]]}
+{"character":"定","definition":"decide, settle, fix\r","pinyin":["dìng"],"decomposition":"⿱宀⿱一龰","radical":"宀","matches":[[0],[0],[0],[1,0],[1,1],[1,1],[1,1],[1,1]]}
+{"character":"实","definition":"real, true; honest, sincere\r","pinyin":["shí"],"decomposition":"⿱宀头","radical":"宀","matches":[[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"寸","definition":"inch; small, tiny; KangXi radical 41\r","pinyin":["cùn"],"decomposition":"⿻？？","radical":"寸","matches":[null,null,null]}
+{"character":"将","definition":"will, going to, future; general\r","pinyin":["jiāng"],"decomposition":"⿰丬⿱夕寸","radical":"丬","matches":[[0],[0],[0],[1,0],[1,0],[1,0],[1,1],[1,1],[1,1]]}
+{"character":"小","definition":"small, tiny, insignificant\r","pinyin":["xiǎo"],"decomposition":"⿻亅八","radical":"小","matches":[[0],[1],[1]]}
+{"character":"尢","definition":"weak; KangXi radical 43\r","pinyin":["yóu"],"decomposition":"⿸？乚","radical":"尢","matches":[null,null,[1]]}
+{"character":"尤","definition":"especially, particularly\r","pinyin":["yóu"],"decomposition":"⿻尢丶","etymology":{"type":"pictophonetic","phonetic":"尢","semantic":"丶"},"radical":"尢","matches":[[0],[0],[0],[1]]}
+{"character":"就","definition":"just, simply; to come, go to; to approach, near\r","pinyin":["jiù"],"decomposition":"⿰京尤","radical":"尢","matches":[[0],[0],[0],[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"尸","definition":"corpse; to impersonate the dead; to preside; KangXi radical 44\r","pinyin":["shī"],"decomposition":"⿻丨？","radical":"尸","matches":[null,null,[0]]}
+{"character":"工","definition":"labor, work; worker, laborer\r","pinyin":["gōng"],"decomposition":"⿱一丄","radical":"工","matches":[[0],[1],[1]]}
+{"character":"巾","definition":"kerchief; towel; turban; KangXi radical number 50\r","pinyin":["jīn"],"decomposition":"⿻冂丨","radical":"巾","matches":[[0],[0],[1]]}
+{"character":"布","definition":"cotton cloth, textiles, linen\r","pinyin":["bù"],"decomposition":"⿸？巾","radical":"巾","matches":[[1],[1],[1],[1],[1]]}
+{"character":"希","definition":"rare; hope, expect, strive for\r","pinyin":["xī"],"decomposition":"⿱乂布","radical":"巾","matches":[[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"帮","definition":"help, assist; defend; shoe upper\r","pinyin":["bāng"],"decomposition":"⿱邦巾","etymology":{"type":"pictophonetic","phonetic":"邦","semantic":"巾"},"radical":"巾","matches":[[0],[0],[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"干","definition":"oppose, offend; invade; dried\r","pinyin":["gàn"],"decomposition":"⿱一十","radical":"干","matches":[[0],[1],[1]]}
+{"character":"广","definition":"wide, extensive, broad; rad. 53\r","pinyin":["guǎng"],"decomposition":"⿻丶厂","radical":"广","matches":[[0],[1],[1]]}
+{"character":"廾","definition":"two hands; KangXi radical 55\r","pinyin":["gǒng"],"decomposition":"⿻丿十","radical":"廾","matches":[[1],[0],[1]]}
+{"character":"弋","definition":"catch, arrest; shoot with bow\r","pinyin":["yì"],"decomposition":"⿺？丶","radical":"弋","matches":[null,null,[1]]}
+{"character":"弓","definition":"bow; curved, arched; KangXi radical number 57\r","pinyin":["gōng"],"decomposition":"⿱？？","radical":"弓","matches":[null,null,null]}
+{"character":"彐","definition":"snout; KangXi radical 58\r","pinyin":["jì"],"decomposition":"⿹？二","radical":"彐","matches":[[1],[1],[1]]}
+{"character":"当","definition":"bear, accept, undertake; just\r","pinyin":["dāng"],"decomposition":"⿱⺌彐","radical":"⺌","matches":[[0],[0],[0],[1],[1],[1]]}
+{"character":"心","definition":"heart; mind, intelligence; soul\r","pinyin":["xīn"],"decomposition":"⿲丿⿺乚丶丶","radical":"心","matches":[[0],[1,0],[1,1],[2]]}
+{"character":"忄","definition":"heart; radical number 61\r","pinyin":["xin"],"decomposition":"⿻丨八","radical":"忄","matches":[[1],[1],[0]]}
+{"character":"思","definition":"think, consider, ponder; final particle\r","pinyin":["sī"],"decomposition":"⿱田心","radical":"心","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"怪","definition":"strange, unusual, peculiar\r","pinyin":["guài"],"decomposition":"⿰忄圣","radical":"忄","matches":[[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"总","definition":"collect; overall, altogether\r","pinyin":["zǒng"],"decomposition":"⿱⿱丷口心","radical":"丷","matches":[[0,0],[0,0],[0,1],[0,1],[0,1],[1],[1],[1],[1]]}
+{"character":"意","definition":"thought, idea, opinion; think\r","pinyin":["yì"],"decomposition":"⿱音心","radical":"心","matches":[[0],[0],[0],[0],[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"愿","definition":"sincere, honest, virtuous\r","pinyin":["yuàn"],"decomposition":"⿱原心","radical":"心","matches":[[0],[0],[0],[0],[0],[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"懂","definition":"understand, comprehend\r","pinyin":["dǒng"],"decomposition":"⿰忄董","etymology":{"type":"pictophonetic","phonetic":"董","semantic":"忄"},"radical":"忄","matches":[[0],[0],[0],[1],[1],[1],[1],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"戈","definition":"halberd, spear, lance; rad. 62\r","pinyin":["gē"],"decomposition":"⿻弋丿","radical":"戈","matches":[[0],[0],[1],[0]]}
+{"character":"戊","definition":"5th heavenly stem\r","pinyin":["wù"],"decomposition":"⿰丿戈","radical":"戈","matches":[[1],[0],[1],[1],[1]]}
+{"character":"成","definition":"completed, finished, fixed\r","pinyin":["chéng"],"decomposition":"⿵戊丁","radical":"戈","matches":[[0],[0],[1],[0],[0],[0]]}
+{"character":"户","definition":"door; family\r","pinyin":["hù"],"decomposition":"⿱丶尸","radical":"户","matches":[[0],[1],[1],[1]]}
+{"character":"扁","definition":"flat; tablet, signboard\r","pinyin":["biǎn"],"decomposition":"⿸户冊","radical":"户","matches":[[0],[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"攵","definition":"rap, tap; radical number 66\r","pinyin":["pū"],"decomposition":"⿱？乂","radical":"攵","matches":[null,null,[1],[1]]}
+{"character":"故","definition":"ancient, old; reason, because\r","pinyin":["gù"],"decomposition":"⿰古攵","etymology":{"type":"pictophonetic","phonetic":"古","semantic":"攵"},"radical":"攵","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"斗","definition":"Chinese peck; liquid measure\r","pinyin":["dòu"],"decomposition":"⿻⺀十","radical":"斗","matches":[[0],[0],[1],[1]]}
+{"character":"日","definition":"sun; day; daytime\r","pinyin":["rì"],"decomposition":"⿻口一","radical":"日","matches":[[0],[0],[1],[0]]}
+{"character":"旦","definition":"dawn; morning; day\r","pinyin":["dàn"],"decomposition":"⿱日一","radical":"日","matches":[[0],[0],[0],[0],[1]]}
+{"character":"是","definition":"indeed, yes, right; to be; demonstrative pronoun, this, that\r","pinyin":["shì"],"decomposition":"⿱旦龰","radical":"日","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"月","definition":"moon; month; KangXi radical 74\r","pinyin":["yuè"],"decomposition":"⿻冂二","radical":"月","matches":[[0],[0],[1],[1]]}
+{"character":"望","definition":"to look at, look forward; to hope, expect\r","pinyin":["wàng"],"decomposition":"⿱⿰亡月王","etymology":{"type":"pictophonetic","phonetic":"王","semantic":"肓"},"radical":"月","matches":[[0,0],[0,0],[0,0],[0,1],[0,1],[0,1],[0,1],[1],[1],[1],[1]]}
+{"character":"木","definition":"tree; wood, lumber; wooden\r","pinyin":["mù"],"decomposition":"⿻十八","radical":"木","matches":[[0],[0],[1],[1]]}
+{"character":"李","definition":"plum; judge; surname\r","pinyin":["lǐ"],"decomposition":"⿱木子","radical":"木","matches":[[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"林","definition":"forest, grove; surname\r","pinyin":["lín"],"decomposition":"⿰木木","radical":"木","matches":[[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"果","definition":"fruit; result\r","pinyin":["guǒ"],"decomposition":"⿻日木","radical":"木","matches":[[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"梦","definition":"dream; visionary; wishful\r","pinyin":["mèng"],"decomposition":"⿱林夕","radical":"木","matches":[[0],[0],[0],[0],[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"止","definition":"stop, halt, desist; detain\r","pinyin":["zhǐ"],"decomposition":"⿱⿰丨⺊一","radical":"止","matches":[[0,1],[0,1],[0,0],[1]]}
+{"character":"此","definition":"this, these; in this case, then\r","pinyin":["cǐ"],"decomposition":"⿰止匕","radical":"止","matches":[[0],[0],[0],[0],[1],[1]]}
+{"character":"火","definition":"fire, flame; burn; anger, rage\r","pinyin":["huǒ"],"decomposition":"⿻丷人","radical":"火","matches":[[0],[0],[1],[1]]}
+{"character":"炎","definition":"flame, blaze; hot\r","pinyin":["yán"],"decomposition":"⿱火火","radical":"火","matches":[[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"父","definition":"father; KangXi radical 88\r","pinyin":["fù"],"decomposition":"⿱八乂","radical":"父","matches":[[0],[0],[1],[1]]}
+{"character":"牛","definition":"cow, ox, bull; KangXi radical93\r","pinyin":["niú"],"decomposition":"⿻⿰丿一十","radical":"牛","matches":[[0,0],[0,1],[1],[1]]}
+{"character":"王","definition":"king, ruler; royal; surname\r","pinyin":["wáng"],"decomposition":"⿱一土","radical":"王","matches":[[0],[1],[1],[1]]}
+{"character":"生","definition":"life, living, lifetime; birth\r","pinyin":["shēng"],"decomposition":"⿻？土","radical":"生","matches":[null,null,[1],[1],[1]]}
+{"character":"田","definition":"field, arable land, cultivated\r","pinyin":["tián"],"decomposition":"⿴口十","radical":"田","matches":[[0],[0],[1],[1],[0]]}
+{"character":"番","definition":"to take turns; a turn, a time; to repeat\r","pinyin":["fān"],"decomposition":"⿱釆田","radical":"田","matches":[[0],[0],[0],[0],[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"疒","definition":"sick; KangXi radical 104\r","pinyin":["nè"],"decomposition":"⿰冫广","radical":"疒","matches":[[1],[1],[1],[0],[0]]}
+{"character":"瘦","definition":"thin, emaciated, lean; meager\r","pinyin":["shòu"],"decomposition":"⿸疒叟","radical":"疒","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"白","definition":"white; pure, unblemished; bright\r","pinyin":["bái"],"decomposition":"⿱丿日","radical":"白","matches":[[0],[1],[1],[1],[1]]}
+{"character":"目","definition":"eye; look, see; division, topic\r","pinyin":["mù"],"decomposition":"⿴口二","radical":"目","matches":[[0],[0],[1],[1],[0]]}
+{"character":"真","definition":"real, actual, true, genuine\r","pinyin":["zhēn"],"decomposition":"⿱十具","radical":"目","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"矢","definition":"arrow, dart; vow, swear\r","pinyin":["shǐ"],"decomposition":"⿱？大","radical":"矢","matches":[null,null,[1],[1],[1]]}
+{"character":"矮","definition":"short, dwarf; low\r","pinyin":["ǎi"],"decomposition":"⿰矢委","radical":"矢","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"禾","definition":"grain still on stalk; rice plant\r","pinyin":["hé"],"decomposition":"⿻千八","radical":"禾","matches":[[0],[0],[0],[1],[1]]}
+{"character":"科","definition":"section, department, science\r","pinyin":["kē"],"decomposition":"⿰禾斗","radical":"禾","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"立","definition":"stand; let stand; establish, set\r","pinyin":["lì"],"decomposition":"⿱亠䒑","radical":"立","matches":[[0],[0],[1],[1],[1]]}
+{"character":"第","definition":"sequence, number; grade, degree\r","pinyin":["dì"],"decomposition":"⿱⺮⿻弓丿","radical":"⺮","matches":[[0],[0],[0],[0],[0],[0],[1,0],[1,0],[1,0],[1,0],[1,1]]}
+{"character":"篇","definition":"chapter, section, essay, article\r","pinyin":["piān"],"decomposition":"⿱⺮扁","radical":"⺮","matches":[[0],[0],[0],[0],[0],[0],[1],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"米","definition":"hulled or husked uncooked rice\r","pinyin":["mǐ"],"decomposition":"⿻丷木","radical":"米","matches":[[0],[0],[1],[1],[1],[1]]}
+{"character":"纟","definition":"silk; KangXi radical 120\r","pinyin":["sī"],"decomposition":"⿱？一","radical":"纟","matches":[[1],[1],[1]]}
+{"character":"练","definition":"to practice, drill, exercise, train\r","pinyin":["liàn"],"decomposition":"⿰纟东","radical":"纟","matches":[[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"羽","definition":"feather, plume; wings; rad. 124\r","pinyin":["yǔ"],"decomposition":"⿰习习","radical":"羽","matches":[[0],[0],[0],[1],[1],[1]]}
+{"character":"翻","definition":"flip over, upset, capsize\r","pinyin":["fān"],"decomposition":"⿰番羽","etymology":{"type":"pictophonetic","phonetic":"番","semantic":"羽"},"radical":"羽","matches":[[0],[0],[0],[0],[0],[0],[0],[0],[0],[0],[0],[0],[1],[1],[1],[1],[1],[1]]}
+{"character":"耳","definition":"ear; merely, only; handle\r","pinyin":["ěr"],"decomposition":"⿻？二","etymology":{"type":"pictophonetic","phonetic":"二"},"radical":"耳","matches":[null,null,null,[1],[1],null]}
+{"character":"聪","definition":"intelligent, clever, bright\r","pinyin":["cōng"],"decomposition":"⿰耳总","radical":"耳","matches":[[0],[0],[0],[0],[0],[0],[1],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"肓","definition":"region between heart and diaphragm\r","pinyin":["huāng"],"decomposition":"⿱亡月","radical":"月","matches":[[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"胖","definition":"fat, obese; fatty\r","pinyin":["pàng"],"decomposition":"⿰月半","radical":"⺼","matches":[[0],[0],[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"胡","definition":"recklessly, foolishly; wildly\r","pinyin":["hú"],"decomposition":"⿰古月","radical":"⺼","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"臼","definition":"mortar; bone joint socket\r","pinyin":["jiù"],"decomposition":"⿵⿲丨⿱丿一⿹？一一","radical":"臼","matches":[[0,1,0],[0,0],[0,1,1],null,[0,2,1],[1]]}
+{"character":"艮","definition":"seventh of eight diagrams\r","pinyin":["gěn"],"decomposition":"⿸⿰？？⿺？丿","radical":"艮","matches":[null,null,null,null,[1,1],null]}
+{"character":"艹","definition":"grass; radical number 140\r","pinyin":["cao"],"decomposition":"⿻十丨","radical":"艹","matches":[[0],[0],[1]]}
+{"character":"董","definition":"direct, supervise; surname\r","pinyin":["dǒng"],"decomposition":"⿱艹重","radical":"艹","matches":[[0],[0],[0],[1],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"言","definition":"words, speech; speak, say\r","pinyin":["yán"],"decomposition":"⿱亠⿱二口","radical":"言","matches":[[0],[0],[1,0],[1,0],[1,1],[1,1],[1,1]]}
+{"character":"讠","definition":"simplified KangXi radical 149\r","pinyin":["yán"],"decomposition":"⿻丶？","radical":"讠","matches":[[0],null]}
+{"character":"讲","definition":"explain; discuss; talk\r","pinyin":["jiǎng"],"decomposition":"⿰讠井","radical":"讠","matches":[[0],[0],[1],[1],[1],[1]]}
+{"character":"语","definition":"language, words; saying, expression\r","pinyin":["yǔ"],"decomposition":"⿰讠吾","radical":"讠","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"读","definition":"read, study; pronounce\r","pinyin":["dú"],"decomposition":"⿰讠卖","radical":"讠","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"课","definition":"lesson; course; classwork\r","pinyin":["kè"],"decomposition":"⿰讠果","radical":"讠","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"谈","definition":"talk; conversation; surname\r","pinyin":["tán"],"decomposition":"⿰讠炎","radical":"讠","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"贝","definition":"sea shell; money, currency\r","pinyin":["bèi"],"decomposition":"⿻冂人","radical":"贝","matches":[[0],[0],[1],[1]]}
+{"character":"走","definition":"walk, go on foot; run; leave\r","pinyin":["zǒu"],"decomposition":"⿱土龰","radical":"走","matches":[[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"赶","definition":"pursue, follow; expel, drive away\r","pinyin":["gǎn"],"decomposition":"⿺走干","etymology":{"type":"pictophonetic","phonetic":"干","semantic":"走"},"radical":"走","matches":[[0],[0],[0],[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"车","definition":"cart, vehicle; carry in cart\r","pinyin":["chē"],"decomposition":"⿻七十","radical":"车","matches":[[1],[0],[0],[1]]}
+{"character":"辶","definition":"walk; walking; KangXi radical 162\r","pinyin":["chuò"],"decomposition":"⿳丶了乀","radical":"辶","matches":[[0],[1],[2]]}
+{"character":"退","definition":"step back, retreat, withdraw\r","pinyin":["tuì"],"decomposition":"⿺辶艮","radical":"辶","matches":[[1],[1],[1],[1],[1],[1],[0],[0],[0]]}
+{"character":"遍","definition":"everywhere, all over, throughout\r","pinyin":["biàn"],"decomposition":"⿺辶扁","etymology":{"type":"pictophonetic","phonetic":"扁","semantic":"辶"},"radical":"辶","matches":[[1],[1],[1],[1],[1],[1],[1],[1],[1],[0],[0],[0]]}
+{"character":"邦","definition":"nation, country, state\r","pinyin":["bāng"],"decomposition":"⿰丰阝","radical":"阝","matches":[[0],[0],[0],[0],[1],[1]]}
+{"character":"釆","definition":"distinguish; KangXi radical 165\r","pinyin":["biàn"],"decomposition":"⿱丿米","radical":"釆","matches":[[0],[1],[1],[1],[1],[1],[1]]}
+{"character":"里","definition":"unit of distance; village; lane\r","pinyin":["lǐ"],"decomposition":"⿱田土","radical":"里","matches":[[0],[0],[0],[0],[1],[1],[1]]}
+{"character":"重","definition":"heavy, weighty; double\r","pinyin":["zhòng"],"decomposition":"⿱千里","radical":"里","matches":[[0],[0],[1],[1],[1],[1],[1],[1],[1]]}
+{"character":"阝","definition":"place; KangXi radical 170\r","pinyin":["fù"],"decomposition":"⿰丨？","radical":"阝","matches":[null,[0]]}
+{"character":"陈","definition":"exhibit, display; plead; a surname\r","pinyin":["chén"],"decomposition":"⿰阝东","radical":"阝","matches":[[0],[0],[1],[1],[1],[1],[1]]}
+{"character":"音","definition":"sound, tone, pitch, pronunciation\r","pinyin":["yīn"],"decomposition":"⿱立日","radical":"音","matches":[[0],[0],[0],[0],[0],[1],[1],[1],[1]]}
+{"character":"页","definition":"page, sheet, leaf; rad. no. 181\r","pinyin":["yè"],"decomposition":"⿱丆贝","radical":"页","matches":[[0],[0],[1],[1],[1],[1]]}
+{"character":"题","definition":"forehead; title, headline; theme\r","pinyin":["tí"],"decomposition":"⿺是页","radical":"页","matches":[[0],[0],[0],[0],[0],[0],[0],[0],[0],[1],[1],[1],[1],[1],[1]]}
+{"character":"龰","pinyin":[],"decomposition":"⿺人⺊","radical":"止","matches":[[1],[1],[0],[0]]}
+{"character":"龹","pinyin":[],"decomposition":"⿱丷夫","radical":"丷","matches":[[0],[1],[1],[1],[1]]}
